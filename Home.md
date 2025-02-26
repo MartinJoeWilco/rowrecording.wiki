@@ -13,6 +13,7 @@ Welcome to the Hailo-8L scull project.
 Objective: Publish some basic rowing statistics through the use of Raspberry Pi's Hailo-8 image detection.
 
 So what? Demonstrate that with some basic knowledge and dedication you can run your own custom AI model.
+
 Again, so what? Technological innovation is/has always displaced jobs (reference), being able to adjust and adopt will set you up for success. 
 
 
